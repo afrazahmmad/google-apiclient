@@ -3,6 +3,7 @@ composer.lock
 .DS_Store
 /build
 /.idea
-/.vscode
 .phpunit.result.cache
 .php_cs.cache
+config.bat
+node_modules
